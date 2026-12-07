@@ -1,0 +1,19 @@
+openapi-specs/iot/api/public/deviceListV2.yaml
+  s_f8390c2941602a::t_be9fbb3b6d4250 38-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "ea73b3abf8af612a42691be91a775d8fd0038377",
+  "prompts": {},
+  "sessions": {
+    "s_f8390c2941602a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8779b02a-fb62-4bfa-a8c8-843852b5a2fb",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Yifei Hu <yifhu@paloaltonetworks.com>"
+    }
+  }
+}
